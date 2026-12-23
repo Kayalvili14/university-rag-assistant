@@ -1,0 +1,33 @@
+
+[
+  {
+    "question": "What is encryption?",
+    "expected_answer": "Converting plaintext into ciphertext using a key.",
+    "expected_pages": [7]
+  },
+  {
+    "question": "What is decryption?",
+    "expected_answer": "Converting ciphertext into plaintext using the appropriate key.",
+    "expected_pages": [7]
+  },
+  {
+    "question": "What are the objectives of cryptography?",
+    "expected_answer": "Confidentiality, integrity, authenticity and non-repudiation.",
+    "expected_pages": [2]
+  },
+  {
+    "question": "What is plaintext?",
+    "expected_answer": "Intelligible or readable data.",
+    "expected_pages": [7]
+  },
+  {
+    "question": "How do you bake a chocolate cake?",
+    "expected_answer": null,
+    "expected_pages": []
+  },
+  {
+    "question": "How do plants perform photosynthesis?",
+    "expected_answer": null,
+    "expected_pages": []
+  }
+]
